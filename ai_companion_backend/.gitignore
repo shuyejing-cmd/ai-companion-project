@@ -1,0 +1,13 @@
+# 虚拟环境
+venv/
+.venv/
+
+# 环境变量文件 (包含密钥)
+.env
+
+# ChromaDB 数据库文件
+.chroma/
+
+# Python 缓存
+__pycache__/
+*.pyc
