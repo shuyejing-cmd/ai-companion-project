@@ -1,0 +1,33 @@
+<view class="chat-container">
+  <scroll-view class="message-list" scroll-y="true" scroll-into-view="{{scrollToView}}">
+    <block wx:for="{{messageList}}" wx:key="index">
+      <view class="message-item {{item.role}}">
+        <view class="content">{{item.content}}</view>
+      </view>
+    </block>
+    <view id="bottom-anchor"></view>
+  </scroll-view>
+
+  <view class="settings-entry">
+    <navigator url="/pages/settings/settings" class="settings-link">
+      切换AI人格
+    </navigator>
+  </view>
+
+  <view class="input-area">
+    <input 
+      class="input-box" 
+      type="text" 
+      placeholder="{{ isLoading ? '正在连接...' : '请输入消息...' }}" 
+      value="{{inputValue}}" 
+      bindinput="onInput"
+      disabled="{{isLoading}}"
+    />
+    <button 
+      class="send-button" 
+      bindtap="onSend"
+      disabled="{{isLoading}}"
+      loading="{{isLoading}}"
+    >发送</button>
+  </view>
+</view>

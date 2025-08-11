@@ -1,0 +1,53 @@
+/* pages/settings/settings.wxss */
+page {
+    background-color: #f4f4f4;
+    padding: 30rpx;
+  }
+  
+  .setting-card {
+    background-color: #fff;
+    border-radius: 20rpx;
+    padding: 30rpx;
+  }
+  
+  .setting-title {
+    font-size: 32rpx;
+    font-weight: bold;
+    margin-bottom: 20rpx;
+    color: #333;
+  }
+  
+  .persona-list {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .persona-item {
+    display: flex;
+    align-items: center;
+    padding: 25rpx 0;
+    border-bottom: 1rpx solid #f0f0f0;
+  }
+  
+  .persona-item:last-child {
+    border-bottom: none;
+  }
+  
+  .persona-info {
+    flex: 1;
+  }
+  
+  .persona-name {
+    font-size: 30rpx;
+    color: #333;
+  }
+  
+  .persona-desc {
+    font-size: 24rpx;
+    color: #999;
+    margin-top: 8rpx;
+  }
+  
+  .radio {
+    transform: scale(0.9);
+  }

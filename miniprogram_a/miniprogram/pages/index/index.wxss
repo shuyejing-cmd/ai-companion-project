@@ -1,0 +1,94 @@
+/* pages/index/index.wxss */
+/* 整体页面容器 */
+page {
+    height: 100%;
+  }
+  
+  .chat-container {
+    display: flex;
+    flex-direction: column;
+    height: 100vh; /* 视图窗口的100%高度 */
+    background-color: #f4f4f4;
+  }
+  
+  /* 消息列表区域 */
+  .message-list {
+    flex: 1; /* 占据所有剩余空间 */
+    padding: 20rpx;
+    box-sizing: border-box;
+    overflow-y: auto;
+  }
+  
+  /* 单条消息项 */
+  .message-item {
+    display: flex;
+    margin-bottom: 20rpx;
+  }
+  
+  .message-item .content {
+    padding: 16rpx 24rpx;
+    border-radius: 12rpx;
+    max-width: 70%;
+    word-wrap: break-word;
+  }
+  
+  /* AI角色的消息样式（靠左） */
+  .message-item.ai {
+    justify-content: flex-start;
+  }
+  
+  .message-item.ai .content {
+    background-color: #ffffff;
+    color: #333;
+  }
+  
+  /* 用户角色的消息样式（靠右） */
+  .message-item.user {
+    justify-content: flex-end;
+  }
+  
+  .message-item.user .content {
+    background-color: #4c86e4;
+    color: #ffffff;
+  }
+  
+  /* 底部输入区域 */
+  .input-area {
+    display: flex;
+    align-items: center;
+    padding: 16rpx;
+    background-color: #fff;
+    border-top: 1rpx solid #e0e0e0;
+  }
+  
+  .input-box {
+    flex: 1;
+    height: 80rpx;
+    background-color: #f4f4f4;
+    border-radius: 40rpx;
+    padding: 0 30rpx;
+    margin-right: 16rpx;
+  }
+  
+  .send-button {
+    width: 120rpx;
+    height: 80rpx;
+    line-height: 80rpx;
+    background-color: #4c86e4;
+    color: #fff;
+    border-radius: 40rpx;
+    padding: 0;
+    font-size: 28rpx;
+  }
+  .settings-entry {
+    display: flex;
+    justify-content: center;
+    padding: 10rpx 0;
+    background-color: #f4f4f4;
+  }
+  
+  .settings-link {
+    font-size: 24rpx;
+    color: #888;
+    text-decoration: underline;
+  }

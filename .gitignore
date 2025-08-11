@@ -1,0 +1,46 @@
+# ============== AI Companion Backend Specific ================
+# Python 虚拟环境，非常重要，绝不能上传
+/AI_COMPANION_BACKEND/venv/
+
+# Python 编译缓存文件
+/AI_COMPANION_BACKEND/__pycache__/
+/AI_COMPANION_BACKEND/**/*.pyc
+
+# IDE/编辑器配置文件 (例如 VSCode)
+/AI_COMPANION_BACKEND/.vscode/
+
+# 敏感信息文件 (API密钥、密码等)
+# 即使现在没有，也要加上，养成好习惯
+/AI_COMPANION_BACKEND/.env
+
+# 本地数据库文件 (不应该上传用户数据)
+/AI_COMPANION_BACKEND/user_settings.db
+/AI_COMPANION_BACKEND/chroma/ # ChromaDB的本地存储
+
+# Huggingface模型缓存或下载的模型文件
+/AI_COMPANION_BACKEND/huggingface/
+# 如果你的download_models.py下载的模型在特定文件夹，也加上
+# /AI_COMPANION_BACKEND/models/
+
+# 测试生成的文件
+/AI_COMPANION_BACKEND/memory.json
+
+
+# ============== WeChat Miniprogram Specific ================
+# 小程序开发者私有配置，包含个人appid等敏感信息
+/miniprogram/project.private.config.json
+
+# Node.js 依赖包 (如果未来使用npm/yarn)
+/miniprogram/node_modules/
+
+# 编译和打包产生的文件
+/miniprogram/dist/
+/miniprogram/build/
+
+
+# ============== General Ignores ========================
+# macOS 系统文件
+.DS_Store
+
+# Windows 缩略图缓存
+Thumbs.db

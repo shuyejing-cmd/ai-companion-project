@@ -1,0 +1,14 @@
+<view class="container">
+  <view class="setting-card">
+    <view class="setting-title">选择AI伴侣人格</view>
+    <radio-group class="persona-list" bindchange="onPersonaChange">
+      <label class="persona-item" wx:for="{{personas}}" wx:key="id">
+        <view class="persona-info">
+          <view class="persona-name">{{item.name}}</view>
+          <view class="persona-desc">{{item.description}}</v.view>
+        </view>
+        <radio value="{{item.id}}" checked="{{item.id === currentPersonaId}}" class="radio"/>
+      </label>
+    </radio-group>
+  </view>
+</view>
